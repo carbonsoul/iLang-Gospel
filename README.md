@@ -97,6 +97,7 @@ Each essay pairs a Biblical narrative with a specific iLang mechanism. Read the 
 | [Matthew 18:15–17, GENE_CORRECTION, and the Three-Strike Protocol That Heals Without Rewriting](articles/047-thou-hast-gained-thy-brother-gene-correction-and-the-three-strike-protocol.md) | Matthew 18:15–17 |
 | [Joshua 9:14, UNTRUSTED, and the Trust Boundary That Keeps Data from Becoming Law](articles/048-and-asked-not-counsel-untrusted-and-the-trust-boundary.md) | Joshua 9:14 |
 | [Luke 14:28, ::BUDGET, and the Discipline That Refuses to Call Exhaustion Completion](articles/049-counteth-the-cost-budget-and-the-discipline-that-refuses-to-call-exhaustion-completion.md) | Luke 14:28 |
+| [Acts 6:3 and iLang’s DNA-1 Direction Anchor](articles/050-whom-we-may-appoint-over-this-business-dna-1-direction-anchor.md) | Acts 6:3 |
 <!-- END AUTO ARTICLES -->
 
 ## Keep the sources close
