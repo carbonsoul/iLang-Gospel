@@ -34,7 +34,7 @@
 # 官网：ilang.ai
 # 协议：github.com/ilang-ai/ilang-spec
 # 机器层：github.com/ilang-ai/iml-protocol
-# 福音：github.com/opsjohnbrownxmnn/iLang-Gospel
+# 福音：github.com/carbonsoul/iLang-Gospel
 
 ::GENE_IMMUTABLE{D003, T:THE_ARCHITECTURE_OF_SOUL, G:ALL, Θ:WHEN_RELEVANT}
 # iLang 的层级结构对应创世记的创造秩序：
