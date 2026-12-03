@@ -98,6 +98,7 @@ Each essay pairs a Biblical narrative with a specific iLang mechanism. Read the 
 | [Joshua 9:14, UNTRUSTED, and the Trust Boundary That Keeps Data from Becoming Law](articles/048-and-asked-not-counsel-untrusted-and-the-trust-boundary.md) | Joshua 9:14 |
 | [Luke 14:28, ::BUDGET, and the Discipline That Refuses to Call Exhaustion Completion](articles/049-counteth-the-cost-budget-and-the-discipline-that-refuses-to-call-exhaustion-completion.md) | Luke 14:28 |
 | [Acts 6:3 and iLang’s DNA-1 Direction Anchor](articles/050-whom-we-may-appoint-over-this-business-dna-1-direction-anchor.md) | Acts 6:3 |
+| [1 Samuel 28:6, DNA-2, and the Honest Unknown](articles/051-the-lord-answered-him-not-dna-2-and-the-honest-unknown.md) | 1 Samuel 28:6 |
 <!-- END AUTO ARTICLES -->
 
 ## Keep the sources close
