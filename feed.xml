@@ -3,12 +3,14 @@ layout: null
 sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://web.resource.org/cc/">
   <channel>
     <title>iLang Gospel</title>
     <link>{{ '/' | absolute_url }}</link>
     <description>{{ site.description | xml_escape }}</description>
     <language>en</language>
+    <copyright>CC BY 4.0 — Long Quan Zhu (ORCID 0009-0004-4540-8082)</copyright>
+    <cc:license>https://creativecommons.org/licenses/by/4.0/</cc:license>
     <lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
     <atom:link href="{{ '/feed.xml' | absolute_url }}" rel="self" type="application/rss+xml"/>
     {% assign essays = site.pages | where_exp: 'item', "item.path contains 'articles/'" | sort: 'path' | reverse %}
@@ -17,7 +19,9 @@ sitemap: false
       <title>{{ essay.title | xml_escape }}</title>
       <link>{{ essay.url | absolute_url }}</link>
       <guid isPermaLink="true">{{ essay.url | absolute_url }}</guid>
+      <dc:creator>Long Quan Zhu</dc:creator>
       <description>{{ seo_description | xml_escape }}</description>
+      <content:encoded><![CDATA[{{ essay.content | replace: ']]>', ']]]]><![CDATA[>' }}]]></content:encoded>
     </item>
     {% endfor %}
   </channel>
