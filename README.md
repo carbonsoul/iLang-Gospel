@@ -100,6 +100,7 @@ Each essay pairs a Biblical narrative with a specific iLang mechanism. Read the 
 | [Acts 6:3 and iLang’s DNA-1 Direction Anchor](articles/050-whom-we-may-appoint-over-this-business-dna-1-direction-anchor.md) | Acts 6:3 |
 | [1 Samuel 28:6, DNA-2, and the Honest Unknown](articles/051-the-lord-answered-him-not-dna-2-and-the-honest-unknown.md) | 1 Samuel 28:6 |
 | [Joshua 4:6, MODULE::MEMORY, and the Record That Outlives the Session](articles/052-what-mean-ye-by-these-stones-memory-that-outlives-the-session.md) | Joshua 4:6 |
+| [Proverbs 26:11, Saul's Two Confessions, and the Error That Cannot Be Made Twice](articles/053-as-a-dog-returneth-dna-3-and-the-error-never-made-twice.md) | Proverbs 26:11 |
 <!-- END AUTO ARTICLES -->
 
 ## Keep the sources close
