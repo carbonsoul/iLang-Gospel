@@ -4,7 +4,7 @@
 
 > As a dog returneth to his vomit, so a fool returneth to his folly. Seest thou a man wise in his own conceit? there is more hope of a fool than of him. — [Proverbs 26:11–12, KJV](https://www.biblegateway.com/passage/?search=Proverbs%2026%3A11-12&version=KJV)
 
-Almost every system for correcting a machine assumes error is rare. Guard the input, validate the output, and the system will be sound. The proverb assumes the opposite: error is ordinary, and the only question worth asking is whether it returns.
+Almost every system for correcting a machine assumes error is rare: guard the input, validate the output, and it will be sound. The proverb assumes the opposite: error is ordinary, and the only question worth asking is whether it returns.
 
 The Hebrew does not say the fool *commits* folly twice. It says he *returneth*. The motion is the subject.
 
@@ -12,7 +12,7 @@ The Hebrew does not say the fool *commits* folly twice. It says he *returneth*. 
 
 Three parties appear in two verses, and they are ranked. The dog returns by appetite, having no memory of the consequence. The fool returns by nature, having no memory at all. The third man returns by argument: he is wise in his own conceit, and of him the proverb says there is *more hope* than of the fool.
 
-That ranking is not sentiment; it is a statement about evidence. A fool's return can be recorded and laid in front of him, and he may not understand it. The conceited man's return cannot be laid in front of him at all, because his first move is to dispute the record. He supplies certainty (`cer`) he does not have, and the canon names that failure precisely:
+That ranking is a statement about evidence. A fool's return can be recorded and laid in front of him, and he may not understand it. The conceited man's return cannot be laid in front of him at all, because his first move is to dispute the record. He supplies certainty (`cer`) he does not have, and the canon names that failure precisely:
 
 ```text
 [DNA-2|honesty] An answer fails by stating a certainty the agent does not
