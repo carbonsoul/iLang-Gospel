@@ -102,6 +102,7 @@ Each essay pairs a Biblical narrative with a specific iLang mechanism. Read the 
 | [Joshua 4:6, MODULE::MEMORY, and the Record That Outlives the Session](articles/052-what-mean-ye-by-these-stones-memory-that-outlives-the-session.md) | Joshua 4:6 |
 | [Proverbs 26:11, Saul's Two Confessions, and the Error That Cannot Be Made Twice](articles/053-as-a-dog-returneth-dna-3-and-the-error-never-made-twice.md) | Proverbs 26:11 |
 | [Numbers 20:11, MODULE::LOOP, and the Authority a Loop Spends](articles/054-he-smote-the-rock-twice-loop-checkpoint-and-the-authority-a-loop-spends.md) | Numbers 20:11 |
+| [Luke 14:11, LOWER_ONLY, and the Rule That Can Only Descend](articles/055-whosoever-exalteth-himself-lower-only-and-the-rule-that-can-only-descend.md) | Luke 14:11 |
 <!-- END AUTO ARTICLES -->
 
 ## Keep the sources close
