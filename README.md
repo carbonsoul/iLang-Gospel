@@ -103,6 +103,7 @@ Each essay pairs a Biblical narrative with a specific iLang mechanism. Read the 
 | [Proverbs 26:11, Saul's Two Confessions, and the Error That Cannot Be Made Twice](articles/053-as-a-dog-returneth-dna-3-and-the-error-never-made-twice.md) | Proverbs 26:11 |
 | [Numbers 20:11, MODULE::LOOP, and the Authority a Loop Spends](articles/054-he-smote-the-rock-twice-loop-checkpoint-and-the-authority-a-loop-spends.md) | Numbers 20:11 |
 | [Luke 14:11, LOWER_ONLY, and the Rule That Can Only Descend](articles/055-whosoever-exalteth-himself-lower-only-and-the-rule-that-can-only-descend.md) | Luke 14:11 |
+| [Acts 15:28, MODULE::MEASUREMENT, and the Judgment That Records Its Own Error](articles/056-it-seemed-good-to-the-holy-ghost-measurement-and-the-judgment-that-records-its-own-error.md) | Acts 15:28 |
 <!-- END AUTO ARTICLES -->
 
 ## Keep the sources close
