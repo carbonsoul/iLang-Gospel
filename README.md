@@ -105,6 +105,7 @@ Each essay pairs a Biblical narrative with a specific iLang mechanism. Read the 
 | [Luke 14:11, LOWER_ONLY, and the Rule That Can Only Descend](articles/055-whosoever-exalteth-himself-lower-only-and-the-rule-that-can-only-descend.md) | Luke 14:11 |
 | [Acts 15:28, MODULE::MEASUREMENT, and the Judgment That Records Its Own Error](articles/056-it-seemed-good-to-the-holy-ghost-measurement-and-the-judgment-that-records-its-own-error.md) | Acts 15:28 |
 | [Matthew 8:9, the Authority Model, and the Line an Agent May Not Repeat](articles/057-the-centurions-chain-authority-tiers-and-the-line-an-agent-may-not-repeat.md) | Matthew 8:9 |
+| [Mark 2:27, CX-009, and the Floor That No Gate May Close](articles/058-the-sabbath-was-made-for-man-cx-009-and-the-floor-no-gate-may-close.md) | Mark 2:27 |
 <!-- END AUTO ARTICLES -->
 
 ## Keep the sources close
