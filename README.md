@@ -108,6 +108,7 @@ Each essay pairs a Biblical narrative with a specific iLang mechanism. Read the 
 | [Mark 2:27, CX-009, and the Floor That No Gate May Close](articles/058-the-sabbath-was-made-for-man-cx-009-and-the-floor-no-gate-may-close.md) | Mark 2:27 |
 | [John 11:50, MODULE::TRAGIC_CHOICE, and the Term Caiaphas Dropped](articles/059-expedient-for-us-tragic-choice-and-the-term-caiaphas-dropped.md) | John 11:50 |
 | [Matthew 23:3, WEIGHT-BETA-1, and Why Elapsed Time Is Not Conduct](articles/060-for-they-say-and-do-not-weight-beta-1-and-why-elapsed-time-is-not-conduct.md) | Matthew 23:3 |
+| [Psalm 50:21, CX-007, and Why Silence Measures Tolerance, Not Approval](articles/061-and-i-kept-silence-cx-007-and-why-silence-measures-tolerance-not-approval.md) | Psalm 50:21 |
 <!-- END AUTO ARTICLES -->
 
 ## Keep the sources close
