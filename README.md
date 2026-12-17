@@ -112,6 +112,7 @@ Each essay pairs a Biblical narrative with a specific iLang mechanism. Read the 
 | [Daniel 6:8, CX-004, and Why a Consistent Law Still Fails the Source Test](articles/062-which-altereth-not-cx-004-and-why-a-consistent-law-still-fails-the-source-test.md) | Daniel 6:8 |
 | [1 Samuel 16:11, ::EXCLUDE, and Why a Gap Closes by Elimination, Not Recall](articles/063-are-here-all-thy-children-exclude-and-why-a-gap-closes-by-elimination-not-recall.md) | 1 Samuel 16:11 |
 | [Jeremiah 36:28, Code Chain, and Why a Rewritten Commit Starts a New Chain](articles/064-take-thee-again-another-roll-code-chain-and-why-a-rewritten-commit-starts-a-new-chain.md) | Jeremiah 36:28 |
+| [Proverbs 25:2, MODULE::PRODUCT, and the Score That Declares What It Hides](articles/065-it-is-the-glory-of-god-to-conceal-module-product-and-the-score-that-declares-what-it-hides.md) | Proverbs 25:2 |
 <!-- END AUTO ARTICLES -->
 
 ## Keep the sources close
