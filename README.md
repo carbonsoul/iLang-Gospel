@@ -115,6 +115,7 @@ Each essay pairs a Biblical narrative with a specific iLang mechanism. Read the 
 | [Proverbs 25:2, MODULE::PRODUCT, and the Score That Declares What It Hides](articles/065-it-is-the-glory-of-god-to-conceal-module-product-and-the-score-that-declares-what-it-hides.md) | Proverbs 25:2 |
 | [Daniel 5:27, the Anchor Framework, and the Marks a Judgment Is Measured By](articles/066-thou-art-weighed-in-the-balances-anchor-framework-and-the-marks-a-judgment-is-measured-by.md) | Daniel 5:27 |
 | [Romans 3:31, the \[EARLIER\] Clause, and the Layer That Answers Without Abolishing](articles/067-yea-we-establish-the-law-earlier-and-the-layer-that-answers.md) | Romans 3:31 |
+| [Proverbs 18:17, the Orthogonality Audit, and the Spec That Lets the Count Decide](articles/068-he-that-is-first-in-his-own-cause-ortho-audit-and-the-count-that-decides.md) | Proverbs 18:17 |
 <!-- END AUTO ARTICLES -->
 
 ## Keep the sources close
