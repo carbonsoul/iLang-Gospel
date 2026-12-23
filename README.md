@@ -118,6 +118,7 @@ Each essay pairs a Biblical narrative with a specific iLang mechanism. Read the 
 | [Proverbs 18:17, the Orthogonality Audit, and the Spec That Lets the Count Decide](articles/068-he-that-is-first-in-his-own-cause-ortho-audit-and-the-count-that-decides.md) | Proverbs 18:17 |
 | [Isaiah 29:11, Conformance Levels, and the Grader Who May Not Read Your Mind](articles/069-i-cannot-for-it-is-sealed-conformance-levels-and-the-grader-who-may-not-read-your-mind.md) | Isaiah 29:11 |
 | [Genesis 2:19, Custom Entities, and the Scope of a Name](articles/070-whatsoever-adam-called-custom-entities-and-the-scope-of-a-name.md) | Genesis 2:19 |
+| [Numbers 30, Default Prior Control, and the Timing of Authority](articles/071-in-the-day-that-he-heareth-default-prior-control-and-the-timing-of-authority.md) | Numbers 30 |
 <!-- END AUTO ARTICLES -->
 
 ## Keep the sources close
