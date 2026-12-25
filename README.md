@@ -120,6 +120,7 @@ Each essay pairs a Biblical narrative with a specific iLang mechanism. Read the 
 | [Genesis 2:19, Custom Entities, and the Scope of a Name](articles/070-whatsoever-adam-called-custom-entities-and-the-scope-of-a-name.md) | Genesis 2:19 |
 | [Numbers 30, Default Prior Control, and the Timing of Authority](articles/071-in-the-day-that-he-heareth-default-prior-control-and-the-timing-of-authority.md) | Numbers 30 |
 | [Proverbs 27:2, ::STATUS, and the Three Hands That Finish a Task](articles/072-let-another-man-praise-thee-status-and-the-three-hands-that-finish-a-task.md) | Proverbs 27:2 |
+| [James 2:18, ::EVIDENCE, and the Artifact That Makes a Claim Auditable](articles/073-shew-me-thy-faith-evidence-and-the-artifact-that-makes-a-claim-auditable.md) | James 2:18 |
 <!-- END AUTO ARTICLES -->
 
 ## Keep the sources close
