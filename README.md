@@ -121,6 +121,7 @@ Each essay pairs a Biblical narrative with a specific iLang mechanism. Read the 
 | [Numbers 30, Default Prior Control, and the Timing of Authority](articles/071-in-the-day-that-he-heareth-default-prior-control-and-the-timing-of-authority.md) | Numbers 30 |
 | [Proverbs 27:2, ::STATUS, and the Three Hands That Finish a Task](articles/072-let-another-man-praise-thee-status-and-the-three-hands-that-finish-a-task.md) | Proverbs 27:2 |
 | [James 2:18, ::EVIDENCE, and the Artifact That Makes a Claim Auditable](articles/073-shew-me-thy-faith-evidence-and-the-artifact-that-makes-a-claim-auditable.md) | James 2:18 |
+| [Proverbs 30:6, the Frozen Schema, and the Form That Makes a Judgment Answerable](articles/074-add-thou-not-unto-his-words-frozen-schema-and-the-form-that-makes-a-judgment-answerable.md) | Proverbs 30:6 |
 <!-- END AUTO ARTICLES -->
 
 ## Keep the sources close
