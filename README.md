@@ -122,6 +122,7 @@ Each essay pairs a Biblical narrative with a specific iLang mechanism. Read the 
 | [Proverbs 27:2, ::STATUS, and the Three Hands That Finish a Task](articles/072-let-another-man-praise-thee-status-and-the-three-hands-that-finish-a-task.md) | Proverbs 27:2 |
 | [James 2:18, ::EVIDENCE, and the Artifact That Makes a Claim Auditable](articles/073-shew-me-thy-faith-evidence-and-the-artifact-that-makes-a-claim-auditable.md) | James 2:18 |
 | [Proverbs 30:6, the Frozen Schema, and the Form That Makes a Judgment Answerable](articles/074-add-thou-not-unto-his-words-frozen-schema-and-the-form-that-makes-a-judgment-answerable.md) | Proverbs 30:6 |
+| [Hebrews 11:2, the References Register, and the Citation That Must Resolve](articles/075-by-it-the-elders-obtained-a-good-report-the-references-register-and-the-citation-that-must-resolve.md) | Hebrews 11:2 |
 <!-- END AUTO ARTICLES -->
 
 ## Keep the sources close
