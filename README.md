@@ -123,6 +123,7 @@ Each essay pairs a Biblical narrative with a specific iLang mechanism. Read the 
 | [James 2:18, ::EVIDENCE, and the Artifact That Makes a Claim Auditable](articles/073-shew-me-thy-faith-evidence-and-the-artifact-that-makes-a-claim-auditable.md) | James 2:18 |
 | [Proverbs 30:6, the Frozen Schema, and the Form That Makes a Judgment Answerable](articles/074-add-thou-not-unto-his-words-frozen-schema-and-the-form-that-makes-a-judgment-answerable.md) | Proverbs 30:6 |
 | [Hebrews 11:2, the References Register, and the Citation That Must Resolve](articles/075-by-it-the-elders-obtained-a-good-report-the-references-register-and-the-citation-that-must-resolve.md) | Hebrews 11:2 |
+| [2 Samuel 24:17, Axiom 4, and the Proposer Who Must Stand in the Affected Set](articles/076-let-thine-hand-be-against-me-axiom-4-and-the-proposer-in-the-affected-set.md) | 2 Samuel 24:17 |
 <!-- END AUTO ARTICLES -->
 
 ## Keep the sources close
