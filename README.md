@@ -125,6 +125,7 @@ Each essay pairs a Biblical narrative with a specific iLang mechanism. Read the 
 | [Hebrews 11:2, the References Register, and the Citation That Must Resolve](articles/075-by-it-the-elders-obtained-a-good-report-the-references-register-and-the-citation-that-must-resolve.md) | Hebrews 11:2 |
 | [2 Samuel 24:17, Axiom 4, and the Proposer Who Must Stand in the Affected Set](articles/076-let-thine-hand-be-against-me-axiom-4-and-the-proposer-in-the-affected-set.md) | 2 Samuel 24:17 |
 | [1 Timothy 3:10, TRUST-WILSON-1, and the Bound a Record Can Pay For](articles/077-let-these-also-first-be-proved-trust-wilson-1-and-the-bound-a-record-can-pay-for.md) | 1 Timothy 3:10 |
+| [1 Samuel 14:29, principal_rule_error, and the Strike That Falls on the Rule](articles/078-my-father-hath-troubled-the-land-principal-rule-error-and-the-strike-that-falls-on-the-rule.md) | 1 Samuel 14:29 |
 <!-- END AUTO ARTICLES -->
 
 ## Keep the sources close
