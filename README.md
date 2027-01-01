@@ -127,6 +127,7 @@ Each essay pairs a Biblical narrative with a specific iLang mechanism. Read the 
 | [1 Timothy 3:10, TRUST-WILSON-1, and the Bound a Record Can Pay For](articles/077-let-these-also-first-be-proved-trust-wilson-1-and-the-bound-a-record-can-pay-for.md) | 1 Timothy 3:10 |
 | [1 Samuel 14:29, principal_rule_error, and the Strike That Falls on the Rule](articles/078-my-father-hath-troubled-the-land-principal-rule-error-and-the-strike-that-falls-on-the-rule.md) | 1 Samuel 14:29 |
 | [Hebrews 5:14, the Two-Layer Split, and the Senses That Are Trained While the Judgment Is Written](articles/079-by-reason-of-use-two-layer-and-the-senses-that-are-trained.md) | Hebrews 5:14 |
+| [John 13:15, ::LESSON, and the Record That Binds No One](articles/080-i-have-given-you-an-example-lesson-and-the-record-that-binds-no-one.md) | John 13:15 |
 <!-- END AUTO ARTICLES -->
 
 ## Keep the sources close
